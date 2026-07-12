@@ -4,43 +4,63 @@
 
 # Harsh Mudgil
 
-**Software Associate @ Mappls · Routing Engines · Backend Engineering**
+### C++ Backend Engineer | Routing Systems | Graph Algorithms
+
+Software Associate at **Mappls**, working on routing-engine internals, graph computation, ETA systems and backend services using **C++, OSRM, Valhalla and Java**.
 
 </div>
 
-## About
+---
 
-I work on routing-engine internals and backend systems, mainly using C++, Java, OSRM, Valhalla, Spring Boot, PostgreSQL, Redis, and Docker.
+## Engineering experience
 
-My current focus includes graph algorithms, route computation, ETA systems, backend scalability, system design, and DSA.
+- Work across **OSRM MLD and Valhalla routing pipelines**, including graph preprocessing, costing, path computation, snapping and API response generation.
 
-## Professional focus
+- Designed route-refresh workflows that reuse a validated route structure while recalculating current duration and ETA without performing a complete reroute.
 
-- OSRM and Valhalla routing-engine internals
-- Route refresh, EV routing and ETA systems
-- Graph algorithms and route computation
-- Routing-engine debugging and customization
+- Investigated and corrected consistency issues between route and matrix computations in an EV-routing pipeline by tracing data through extraction, customization, storage and query stages.
+
+- Debugged routing-correctness problems involving access restrictions, alternative routes, multi-leg requests, graph directionality and request validation.
+
+- Build and troubleshoot C++ routing components where edge metadata, graph state and request-time behaviour must remain consistent across the complete processing pipeline.
 
 ## Featured project
 
 ### Route Catch Game
 
-A real-map routing game built with React, Spring Boot, PostgreSQL, and OSRM.
+A full-stack routing platform and multiplayer map game where users move along real road-network routes generated through OSRM-based routing APIs.
 
-## Technology stack
+**Architecture and capabilities**
 
-```text
-Languages   C++, Java, SQL, JavaScript
-Backend     Spring Boot, PostgreSQL, Redis
-Routing     OSRM (MLD), Valhalla
-Geospatial  OpenStreetMap, Leaflet
-Tools       Docker, Git, Maven, CMake, Postman
-Frontend    React
-```
+- Spring Boot REST backend
+- PostgreSQL with Flyway migrations
+- Redis-backed state and caching workflows
+- JWT authentication and protected APIs
+- Session lifecycle, route history and leaderboards
+- WebSocket/STOMP multiplayer presence and room communication
+- React and Leaflet map interface
+- Docker-based development environment
+- GitHub Actions CI
 
-## Currently learning
+## Core technologies
 
-System design, backend scalability, and DSA.
+| Area | Technologies |
+|---|---|
+| Systems and algorithms | C++, Graph Algorithms, DSA |
+| Routing | OSRM MLD, Valhalla, OpenStreetMap |
+| Backend | Java, Spring Boot, REST APIs, PostgreSQL, Redis |
+| Real-time systems | WebSockets, STOMP |
+| Infrastructure | Docker, GitHub Actions, Maven, CMake, Linux |
+| Frontend and maps | React, JavaScript, Leaflet |
+
+## Current engineering focus
+
+Designing scalable backend systems, strengthening distributed-systems fundamentals and solving advanced graph and algorithmic problems.
+
+## Contact
+
+- GitHub: [halfdimension](https://github.com/halfdimension)
+- Email: [harsh.mudgil2002@gmail.com](mailto:harsh.mudgil2002@gmail.com)
 
 ---
 
