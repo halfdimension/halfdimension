@@ -22,7 +22,7 @@ Software Associate at **Mappls**, working on routing-engine internals, graph com
 
 - Debugged routing-correctness problems involving access restrictions, alternative routes, multi-leg requests, graph directionality and request validation.
 
-- Build and troubleshoot C++ routing components where edge metadata, graph state and request-time behaviour must remain consistent across the complete processing pipeline.
+- Develop and debug C++ routing components where edge metadata, directionality and graph state must remain consistent across preprocessing and request-time execution.
 
 ## Featured project
 
