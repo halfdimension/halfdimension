@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/terminal-profile.svg" alt="Harsh Mudgil terminal profile" width="100%" />
+<img src="./terminal-profile.svg" alt="Harsh Mudgil terminal profile" width="100%" />
 
 # Harsh Mudgil
 
